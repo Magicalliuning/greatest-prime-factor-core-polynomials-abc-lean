@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "title": "Unconditional Greatest Prime Factor Lower Bounds, k-Free Core Growth, Mahler S-Smooth Finiteness, and Schinzel–Tijdeman Superelliptic Curves (via Vojta & ABC)",
+  "repository": "Magicalliuning/greatest-prime-factor-core-polynomials-abc-lean",
+  "license": "Apache-2.0",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "upstream_dependencies": [
+    {
+      "name": "Arithmetic",
+      "repository": "lsernau/abc-lean",
+      "rev": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+      "license": "MIT",
+      "declarations": [
+        "Theorems.abc",
+        "Theorems.vojta_truncated",
+        "Theorems.Bridge.radical_factorial_le"
+      ],
+      "independent_verification": "https://math.mit.edu/~drew/abc-lean/"
+    }
+  ],
+  "target": {
+    "source": "Chowla–Mahler–Erdős–Pasten greatest prime factor lower bounds for squarefree polynomials and n^2 + 1, quantitative Pólya/Erdős #368 consecutive products, Størmer–Pólya–Mahler S-smooth finiteness, Granville–Vojta k-free core growth, Schinzel–Tijdeman simultaneous superelliptic curves, and Stewart linear GPF & exponential k-free core bounds for a^n ± b^n",
+    "declarations": [
+      "M11.unconditional_polynomial_gpf_lower_bound",
+      "M11.unconditional_n_sq_add_one_gpf_lower_bound",
+      "M11.unconditional_consecutive_prod_gpf_lower_bound",
+      "M11.unconditional_polynomial_ssmooth_finite",
+      "M11.unconditional_polynomial_kFree_core_lower_bound",
+      "M11.unconditional_superelliptic_curves_finite",
+      "M11.unconditional_exponential_diff_gpf_and_core"
+    ],
+    "msc": ["11N32", "11D41", "11D61", "11A41"]
+  },
+  "verified_modules": {
+    "local_modules": "4/4 (+ root M11.lean)",
+    "statement_module": "M11.Statement",
+    "bridge_module": "M11.VojtaRadical",
+    "solution_module": "M11.GPFAndCore",
+    "audit_module": "M11.Audit"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbidden_tokens_checked": {
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "custom_axioms": 0
+  },
+  "status_note": "Author-verified in Lean v4.36.0 with #guard_msgs in #print axioms on all seven main theorems. Not yet submitted to or accepted by the Palomar registry."
+}

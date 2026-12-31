@@ -1,0 +1,30 @@
+{
+  "challenge_module": "M11.Statement",
+  "solution_module": "M11.GPFAndCore",
+  "audit_module": "M11.Audit",
+  "theorem_names": [
+    "M11.unconditional_polynomial_gpf_lower_bound",
+    "M11.unconditional_n_sq_add_one_gpf_lower_bound",
+    "M11.unconditional_consecutive_prod_gpf_lower_bound",
+    "M11.unconditional_polynomial_ssmooth_finite",
+    "M11.unconditional_polynomial_kFree_core_lower_bound",
+    "M11.unconditional_superelliptic_curves_finite",
+    "M11.unconditional_exponential_diff_gpf_and_core"
+  ],
+  "definition_names": [
+    "M11.maxPrimeFac",
+    "M11.PolynomialGPFStmt",
+    "M11.NSqAddOneGPFStmt",
+    "M11.ConsecutiveProdGPFStmt",
+    "M11.PolynomialSSmoothFiniteStmt",
+    "M11.PolynomialKFreeCoreStmt",
+    "M11.SuperellipticSimultaneousFiniteStmt",
+    "M11.ExponentialDiffGPFAndCoreStmt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,11 @@
+name = "greatest-prime-factor-core-polynomials-abc"
+version = "0.1.0"
+defaultTargets = ["M11"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[lean_lib]]
+name = "M11"
